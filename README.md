@@ -31,6 +31,8 @@ IMDb используется в примерах предобработки и 
 
 ## Основные достижения
 
+- **Emotion.** Macro-F1 вырос с **0,5264** у Word2Vec mean + LinearSVC до **0,8841 (+68,0%)** у `bhadresh-savani/bert-base-uncased-emotion` + LinearSVC. Использовал CLS-эмбеддинги готового BERT, ранее дообученного на Emotion.
+- **20 Newsgroups, 4 категории.** Macro-F1 вырос с **0,5025** у LDA + LinearSVC до **0,7803 (+55,3%)** у Gradient Boosting после подбора гиперпараметров.
 - **BERT на Emotion.** При одинаковой связке CLS + LinearSVC переход с `bert-base-uncased` на `bhadresh-savani/bert-base-uncased-emotion` повысил macro-F1 с **0,4563** до **0,8841 (+93,8%)**.
 - **Mean pooling.** Замена CLS на усреднение эмбеддингов токенов базового `bert-base-uncased` повысила macro-F1 на Emotion с **0,4563** до **0,5409 (+18,5%)** с LinearSVC, а на четырёх категориях 20 Newsgroups с **0,6453** до **0,6862 (+6,3%)** с Logistic Regression.
 - **Подбор гиперпараметров.** Настройка Gradient Boosting повысила macro-F1 на Emotion с **0,7952** до **0,8377 (+5,3%)**, а на 20 Newsgroups с **0,7469** до **0,7803 (+4,5%)**.
